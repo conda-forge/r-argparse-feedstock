@@ -3,7 +3,7 @@
 
 package:
   name: r-argparse
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e034345fa802f14deb32e53f9c7eecb5af3f25ccfc508b08c46718e3b1481ce0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
